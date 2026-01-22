@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Stonebridge Construction</title>
+<meta name="description" content="Local construction company for renovations, extensions, roofing, masonry, and energy-efficient upgrades." />
+<style>
+:root{--bg:#0b1220;--surface:#0f1a33;--card:#121f3d;--text:#e8eefc;--muted:#b8c4e6;--line:#22325f;--accent:#ffb000;--accent2:#2dd4bf;--shadow:0 14px 40px rgba(0,0,0,.35);--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial;color:var(--text);background:
+radial-gradient(1200px 600px at 10% -10%,rgba(255,176,0,.18),transparent 60%),
+radial-gradient(900px 500px at 85% 10%,rgba(45,212,191,.12),transparent 55%),
+linear-gradient(180deg,var(--bg),#060a14 70%);}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.skip{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip:focus{left:12px;top:12px;width:auto;height:auto;padding:10px 12px;border-radius:12px;background:#000;z-index:9999}
+.container{max-width:1120px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:50;background:rgba(6,10,20,.65);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.bar{display:flex;align-items:center;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;min-width:210px}
+.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff7a00);box-shadow:0 10px 28px rgba(255,176,0,.28);position:relative}
+.logo:after{content:"";position:absolute;inset:9px;border:2px solid rgba(8,13,25,.65);border-top-color:transparent;border-left-color:transparent;border-radius:10px;transform:rotate(7deg)}
+.brand b{letter-spacing:.3px}
+.muted{color:var(--muted)}
+nav{display:flex;align-items:center;gap:10px;margin-left:auto}
+nav a{padding:9px 10px;border-radius:12px;color:var(--muted);font-weight:600;letter-spacing:.1px}
+nav a:hover,nav a[aria-current="page"]{background:rgba(255,255,255,.06);color:var(--text)}
+.lang{display:flex;gap:6px;margin-left:10px;padding-left:10px;border-left:1px solid rgba(255,255,255,.08)}
+.lang button{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:var(--text);padding:8px 10px;border-radius:12px;font-weight:800;letter-spacing:.2px;cursor:pointer}
+.lang button[aria-pressed="true"]{border-color:rgba(255,176,0,.55);box-shadow:0 0 0 3px rgba(255,176,0,.18) inset}
+.menuBtn{display:none;margin-left:auto;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:var(--text);padding:9px 12px;border-radius:12px;font-weight:800;cursor:pointer}
+.hero{padding:44px 0 22px}
+.grid{display:grid;gap:18px}
+.heroGrid{grid-template-columns:1.3fr .9fr;align-items:stretch}
+.kicker{display:inline-flex;align-items:center;gap:10px;padding:8px 12px;border-radius:999px;background:rgba(45,212,191,.08);border:1px solid rgba(45,212,191,.18);color:#bdf6ee;font-weight:700}
+.kdot{width:10px;height:10px;border-radius:99px;background:var(--accent2);box-shadow:0 0 0 4px rgba(45,212,191,.16)}
+h1{font-size:clamp(30px,3.2vw,48px);line-height:1.12;margin:14px 0 10px;letter-spacing:-.5px}
+.lead{font-size:clamp(16px,1.4vw,18px);color:var(--muted);max-width:64ch}
+.ctaRow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 14px;border-radius:14px;font-weight:900;letter-spacing:.2px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06)}
+.btn.primary{background:linear-gradient(135deg,var(--accent),#ff7a00);border-color:rgba(255,176,0,.55);color:#0b1220}
+.btn:hover{transform:translateY(-1px)} .btn:active{transform:translateY(0)}
+.panel{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.10);border-radius:var(--r);box-shadow:var(--shadow)}
+.heroCard{padding:18px}
+.heroStats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.stat{padding:12px;border-radius:14px;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.08)}
+.stat b{display:block;font-size:18px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.badge{padding:8px 10px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);color:var(--muted);font-weight:800}
+section{padding:34px 0}
+.sectionHead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:14px}
+h2{margin:0;font-size:clamp(22px,2.3vw,32px);letter-spacing:-.4px}
+.sub{color:var(--muted);max-width:72ch;margin:6px 0 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{padding:16px;border-radius:var(--r);background:rgba(18,31,61,.68);border:1px solid rgba(255,255,255,.10);box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,176,0,.35);background:rgba(18,31,61,.88)}
+.icon{width:44px;height:44px;border-radius:14px;background:rgba(255,176,0,.14);border:1px solid rgba(255,176,0,.28);display:grid;place-items:center;font-weight:1000;color:var(--accent)}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.list{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.li{padding:12px 14px;border-radius:16px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.08)}
+.li b{display:block}
+.process{counter-reset:step}
+.step{position:relative;padding-left:54px}
+.step:before{counter-increment:step;content:counter(step);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:12px;display:grid;place-items:center;background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.28);color:#c6fbf4;font-weight:1000}
+.projects .card{display:flex;flex-direction:column;gap:10px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-weight:900;font-size:12px;letter-spacing:.2px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);color:var(--muted)}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini{padding:10px 12px;border-radius:14px;background:rgba(0,0,0,.14);border:1px solid rgba(255,255,255,.08);color:var(--muted)}
+.quote{position:relative;padding:16px 16px 14px;border-radius:var(--r);background:rgba(18,31,61,.68);border:1px solid rgba(255,255,255,.10)}
+.quote:before{content:"“";position:absolute;left:12px;top:-10px;font-size:44px;color:rgba(255,176,0,.4);font-weight:1000}
+.q{margin:0;color:var(--text)}
+.who{margin-top:10px;color:var(--muted);font-weight:800}
+.faq details{padding:12px 14px;border-radius:16px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.08)}
+.faq details+details{margin-top:10px}
+.faq summary{cursor:pointer;font-weight:900;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{margin:8px 0 0;color:var(--muted)}
+.contactGrid{grid-template-columns:1.05fr .95fr;align-items:start}
+form{display:grid;gap:10px}
+.field{display:grid;gap:6px}
+label{font-weight:900}
+input,textarea,select{width:100%;padding:12px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:var(--text);outline:none}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus,select:focus{box-shadow:0 0 0 3px rgba(45,212,191,.16);border-color:rgba(45,212,191,.35)}
+.help{font-size:13px;color:var(--muted)}
+.err{display:none;font-size:13px;color:#ffd1d1}
+.ok{display:none;padding:12px 14px;border-radius:16px;background:rgba(45,212,191,.10);border:1px solid rgba(45,212,191,.28);color:#c6fbf4;font-weight:900}
+footer{padding:22px 0;border-top:1px solid rgba(255,255,255,.08);color:var(--muted)}
+.fade{opacity:0;transform:translateY(8px);transition:opacity .55s ease,transform .55s ease}
+.fade.in{opacity:1;transform:none}
+@media (max-width:980px){
+.heroGrid,.contactGrid,.split{grid-template-columns:1fr}
+.cards{grid-template-columns:repeat(2,1fr)}
+.brand{min-width:auto}
+}
+@media (max-width:760px){
+.menuBtn{display:inline-flex}
+nav{position:fixed;inset:64px 12px auto 12px;display:none;flex-direction:column;align-items:stretch;background:rgba(6,10,20,.85);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:10px;box-shadow:var(--shadow)}
+nav.open{display:flex}
+nav a{padding:12px 12px}
+.lang{margin-left:0;padding-left:0;border-left:0;justify-content:flex-start}
+.cards{grid-template-columns:1fr}
+.hero{padding-top:30px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="container bar">
+    <a class="brand" href="#home" aria-label="Stonebridge Construction home">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <b>Stonebridge</b>
+        <div class="muted" data-i18n="brandTag">Construction & Renovation</div>
+      </div>
+    </a>
+
+    <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+
+    <nav id="siteNav" aria-label="Primary">
+      <a href="#home" data-nav data-i18n="navHome">Home</a>
+      <a href="#services" data-nav data-i18n="navServices">Services</a>
+      <a href="#projects" data-nav data-i18n="navProjects">Projects</a>
+      <a href="#about" data-nav data-i18n="navAbout">About Us</a>
+      <a href="#process" data-nav data-i18n="navProcess">Process</a>
+      <a href="#testimonials" data-nav data-i18n="navTestimonials">Testimonials</a>
+      <a href="#faq" data-nav data-i18n="navFaq">FAQ</a>
+      <a href="#contact" data-nav data-i18n="navContact">Contact</a>
+      <div class="lang" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="container grid heroGrid">
+      <div class="fade">
+        <div class="kicker"><span class="kdot" aria-hidden="true"></span><span data-i18n="heroKicker">Local team. Precise work. Clear timelines.</span></div>
+        <h1 data-i18n="heroTitle">Build, renovate, and upgrade—without the stress.</h1>
+        <p class="lead" data-i18n="heroLead">
+          From room-by-room renovations to full extensions, we manage your project end-to-end: planning support, skilled trades, clean sites, and consistent communication.
+        </p>
+        <div class="ctaRow">
+          <a class="btn primary" href="#contact" data-i18n="heroCta1">Request a free site visit</a>
+          <a class="btn" href="#projects" data-i18n="heroCta2">See recent work</a>
+          <a class="btn" href="tel:+4915770000000" aria-label="Call Stonebridge Construction">☎ <span data-i18n="heroCta3">Call now</span></a>
+        </div>
+
+        <div class="badges" aria-label="Highlights">
+          <span class="badge" data-i18n="badge1">Transparent quotes</span>
+          <span class="badge" data-i18n="badge2">Fixed milestones</span>
+          <span class="badge" data-i18n="badge3">Clean & safe sites</span>
+          <span class="badge" data-i18n="badge4">Insured workmanship</span>
+        </div>
+      </div>
+
+      <aside class="panel heroCard fade" aria-label="Key facts">
+        <div class="muted" data-i18n="cardTop">What you can expect</div>
+        <div class="heroStats" role="list">
+          <div class="stat" role="listitem"><b data-i18n="stat1v">12+ years</b><span class="muted" data-i18n="stat1l">hands-on experience</span></div>
+          <div class="stat" role="listitem"><b data-i18n="stat2v">48h</b><span class="muted" data-i18n="stat2l">reply time goal</span></div>
+          <div class="stat" role="listitem"><b data-i18n="stat3v">Warranty</b><span class="muted" data-i18n="stat3l">on agreed work</span></div>
+          <div class="stat" role="listitem"><b data-i18n="stat4v">One lead</b><span class="muted" data-i18n="stat4l">single point of contact</span></div>
+        </div>
+        <div class="li" style="margin-top:10px">
+          <b data-i18n="heroNoteT">Straight answers, no surprises</b>
+          <span class="muted" data-i18n="heroNoteP">We flag risks early (hidden damage, permits, deliveries) and propose options before they become delays.</span>
+        </div>
+        <div class="ctaRow" style="margin-top:12px">
+          <a class="btn primary" href="#services" data-i18n="heroCta4">Explore services</a>
+          <a class="btn" href="#faq" data-i18n="heroCta5">Common questions</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="servicesTitle">Services built around real projects</h2>
+          <p class="sub" data-i18n="servicesSub">Clear scope, quality materials, and a crew that shows up. Choose a single service or bundle a full renovation package.</p>
+        </div>
+        <a class="btn" href="#contact" data-i18n="servicesCta">Get an estimate</a>
+      </div>
+
+      <div class="cards">
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">🏠</div>
+          <h3 data-i18n="srv1t">Renovations & Remodeling</h3>
+          <p data-i18n="srv1p">Kitchen and bathroom refits, new layouts, flooring, plastering, painting, doors, and built-ins—planned to reduce downtime and keep your home usable.</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">🧱</div>
+          <h3 data-i18n="srv2t">Masonry & Structural Work</h3>
+          <p data-i18n="srv2p">Load-bearing walls, openings, lintels, foundations, brick/block repairs, and moisture protection—done with proper calculations and safe site setup.</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">🏗️</div>
+          <h3 data-i18n="srv3t">Extensions & Conversions</h3>
+          <p data-i18n="srv3p">Room additions, garage conversions, attic upgrades, and small builds. We coordinate trades so the timeline stays predictable and the finish is consistent.</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">🧰</div>
+          <h3 data-i18n="srv4t">Roofing, Gutters & Facade</h3>
+          <p data-i18n="srv4p">Leak fixes, insulation upgrades, guttering, flashing, facade repairs, and paint systems that handle weather and reduce maintenance over time.</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3 data-i18n="srv5t">Energy-Efficient Upgrades</h3>
+          <p data-i18n="srv5p">Thermal insulation, airtightness improvements, window/door replacement coordination, and moisture-safe detailing—comfort up, bills down.</p>
+        </article>
+        <article class="card fade">
+          <div class="icon" aria-hidden="true">🧼</div>
+          <h3 data-i18n="srv6t">Commercial Fit-Out & Maintenance</h3>
+          <p data-i18n="srv6p">Retail and office updates, partition walls, finishes, repairs, and scheduled maintenance with minimal disruption—clean handovers, documented progress.</p>
+        </article>
+      </div>
+
+      <div class="panel" style="margin-top:14px;padding:16px">
+        <div class="split">
+          <div class="li fade">
+            <b data-i18n="svcPackT">Need a full package?</b>
+            <span class="muted" data-i18n="svcPackP">We can combine design support, demolition, structure, finishes, and coordination into a single managed plan—one contract, one schedule.</span>
+          </div>
+          <div class="li fade">
+            <b data-i18n="svcScopeT">Scope you can trust</b>
+            <span class="muted" data-i18n="svcScopeP">Each quote includes scope, materials, assumptions, and milestones. Optional upgrades are separated so you stay in control.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="whyTitle">Why homeowners and businesses choose us</h2>
+          <p class="sub" data-i18n="whySub">Construction is stressful when communication is vague. We make it simple: define the work, protect the site, and keep you updated.</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <div class="card fade">
+          <div class="icon" aria-hidden="true">📋</div>
+          <h3 data-i18n="why1t">Transparent planning</h3>
+          <p data-i18n="why1p">We confirm measurements, constraints, and access before we start. You get a timeline, milestone checks, and a clear payment structure.</p>
+        </div>
+        <div class="card fade">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3 data-i18n="why2t">Quality control</h3>
+          <p data-i18n="why2p">Daily site checks, neat finishes, and documented progress photos. If something isn’t right, we fix it—no arguments.</p>
+        </div>
+        <div class="card fade">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3 data-i18n="why3t">Reliable crew</h3>
+          <p data-i18n="why3p">Skilled trades, insured work, and a lead who answers the phone. We respect your home: covers, dust control, and clean handover.</p>
+        </div>
+        <div class="card fade">
+          <div class="icon" aria-hidden="true">⏱️</div>
+          <h3 data-i18n="why4t">On-time mindset</h3>
+          <p data-i18n="why4p">We order early, coordinate deliveries, and avoid “gaps” between trades. When delays happen, you hear it first—with options.</p>
+        </div>
+        <div class="card fade">
+          <div class="icon" aria-hidden="true">✅</div>
+          <h3 data-i18n="why5t">Clear guarantees</h3>
+          <p data-i18n="why5p">Warranty for agreed workmanship. We provide a punch list at the end and resolve it quickly, so you can move on with confidence.</p>
+        </div>
+        <div class="card fade">
+          <div class="icon" aria-hidden="true">🌿</div>
+          <h3 data-i18n="why6t">Responsible materials</h3>
+          <p data-i18n="why6p">We recommend durable, proven materials—moisture-safe assemblies and efficient detailing that reduces long-term costs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="procTitle">Our process: predictable from day one</h2>
+          <p class="sub" data-i18n="procSub">A clear process keeps budgets and timelines stable. You’ll always know what happens next—and what we need from you.</p>
+        </div>
+        <a class="btn" href="#contact" data-i18n="procCta">Book a consultation</a>
+      </div>
+
+      <div class="split">
+        <div class="panel" style="padding:16px">
+          <ol class="list process" style="gap:10px">
+            <li class="li step fade"><b data-i18n="p1t">1) Site visit & goals</b><span class="muted" data-i18n="p1p">We assess the space, listen to priorities, confirm constraints, and discuss finishes and performance targets.</span></li>
+            <li class="li step fade"><b data-i18n="p2t">2) Scope & quote</b><span class="muted" data-i18n="p2p">You receive a written scope with materials, assumptions, and timeline. Options are separated so you can choose.</span></li>
+            <li class="li step fade"><b data-i18n="p3t">3) Prep & protection</b><span class="muted" data-i18n="p3p">We protect floors, isolate dusty areas, plan access, and schedule deliveries so work starts clean and organized.</span></li>
+            <li class="li step fade"><b data-i18n="p4t">4) Build & updates</b><span class="muted" data-i18n="p4p">Daily progress, weekly check-ins, and quick decisions on any surprises. Quality checks at each milestone.</span></li>
+            <li class="li step fade"><b data-i18n="p5t">5) Finish & handover</b><span class="muted" data-i18n="p5p">Punch list, final cleaning, and walk-through. We explain maintenance and provide warranty details.</span></li>
+          </ol>
+        </div>
+
+        <aside class="panel fade" style="padding:16px">
+          <h3 style="margin:0 0 8px;font-size:18px" data-i18n="procSideT">What makes projects go smoothly</h3>
+          <ul class="list" aria-label="Project principles">
+            <li class="li"><b data-i18n="ps1t">Single point of contact</b><span class="muted" data-i18n="ps1p">One lead coordinates trades, materials, and decisions—no “telephone game”.</span></li>
+            <li class="li"><b data-i18n="ps2t">Milestone checks</b><span class="muted" data-i18n="ps2p">We verify structure, waterproofing, and alignment before finishes go on.</span></li>
+            <li class="li"><b data-i18n="ps3t">Dust & noise control</b><span class="muted" data-i18n="ps3p">Protective covers, extraction, and sensible scheduling—especially in occupied homes.</span></li>
+            <li class="li"><b data-i18n="ps4t">Budget clarity</b><span class="muted" data-i18n="ps4p">Changes are priced before execution. No “surprise invoice” at the end.</span></li>
+          </ul>
+          <div class="ctaRow" style="margin-top:12px">
+            <a class="btn primary" href="#contact" data-i18n="procSideCta1">Start a project</a>
+            <a class="btn" href="#projects" data-i18n="procSideCta2">View project notes</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="projTitle">Recent projects</h2>
+          <p class="sub" data-i18n="projSub">Realistic work with real constraints—tight access, occupied homes, weather windows, and deadlines. Here’s how we handled it.</p>
+        </div>
+        <a class="btn" href="#contact" data-i18n="projCta">Ask about your project</a>
+      </div>
+
+      <div class="cards">
+        <article class="card fade">
+          <div class="tags">
+            <span class="tag" data-i18n="tagRenov">Renovation</span>
+            <span class="tag" data-i18n="tagBath">Bathroom</span>
+            <span class="tag" data-i18n="tag2w">2 weeks</span>
+          </div>
+          <h3 data-i18n="pr1t">Compact bathroom rebuild with waterproofing upgrade</h3>
+          <p data-i18n="pr1p">Old tiles had water intrusion behind the shower. We rebuilt the wet area, improved slopes, installed a sealed membrane system, and upgraded ventilation to prevent recurring moisture.</p>
+          <div class="meta" aria-label="Project highlights">
+            <div class="mini" data-i18n="pr1m1">Scope: demo, waterproofing, tiling, fixtures</div>
+            <div class="mini" data-i18n="pr1m2">Challenge: occupied apartment, limited storage</div>
+            <div class="mini" data-i18n="pr1m3">Result: dry walls, clean lines, easy maintenance</div>
+          </div>
+        </article>
+
+        <article class="card fade">
+          <div class="tags">
+            <span class="tag" data-i18n="tagExt">Extension</span>
+            <span class="tag" data-i18n="tagStruct">Structural</span>
+            <span class="tag" data-i18n="tag6w">6 weeks</span>
+          </div>
+          <h3 data-i18n="pr2t">Living room opening with steel support</h3>
+          <p data-i18n="pr2p">The client wanted an open-plan layout. We created a larger opening, installed a steel beam, coordinated engineering, and rebuilt finishes so the change looks original—not “patched”.</p>
+          <div class="meta">
+            <div class="mini" data-i18n="pr2m1">Scope: opening, steel, plaster, paint</div>
+            <div class="mini" data-i18n="pr2m2">Challenge: clean dust control and safe access</div>
+            <div class="mini" data-i18n="pr2m3">Result: brighter space and stronger flow</div>
+          </div>
+        </article>
+
+        <article class="card fade">
+          <div class="tags">
+            <span class="tag" data-i18n="tagRoof">Roofing</span>
+            <span class="tag" data-i18n="tagEnergy">Efficiency</span>
+            <span class="tag" data-i18n="tag4d">4 days</span>
+          </div>
+          <h3 data-i18n="pr3t">Roof leak repair + insulation detail fix</h3>
+          <p data-i18n="pr3p">A recurring leak was caused by damaged flashing and a poorly sealed junction. We replaced the critical sections, corrected insulation continuity, and improved drainage points.</p>
+          <div class="meta">
+            <div class="mini" data-i18n="pr3m1">Scope: flashing, membrane, gutter checks</div>
+            <div class="mini" data-i18n="pr3m2">Challenge: weather window and safe scaffolding</div>
+            <div class="mini" data-i18n="pr3m3">Result: dry attic + lower heat loss</div>
+          </div>
+        </article>
+
+        <article class="card fade">
+          <div class="tags">
+            <span class="tag" data-i18n="tagKitchen">Kitchen</span>
+            <span class="tag" data-i18n="tagFit">Fit-out</span>
+            <span class="tag" data-i18n="tag10d">10 days</span>
+          </div>
+          <h3 data-i18n="pr4t">Kitchen update with durable finishes</h3>
+          <p data-i18n="pr4p">We refreshed the layout without moving major plumbing, replaced surfaces, improved lighting, and added moisture-resistant backing and edge protection for longevity.</p>
+          <div class="meta">
+            <div class="mini" data-i18n="pr4m1">Scope: surfaces, backsplash, lighting coordination</div>
+            <div class="mini" data-i18n="pr4m2">Challenge: keep cooking possible during works</div>
+            <div class="mini" data-i18n="pr4m3">Result: brighter, easier-to-clean kitchen</div>
+          </div>
+        </article>
+
+        <article class="card fade">
+          <div class="tags">
+            <span class="tag" data-i18n="tagFacade">Facade</span>
+            <span class="tag" data-i18n="tagMasonry">Masonry</span>
+            <span class="tag" data-i18n="tag3w">3 weeks</span>
+          </div>
+          <h3 data-i18n="pr5t">Facade repair + repaint with crack prevention</h3>
+          <p data-i18n="pr5p">Hairline cracks and hollow areas were spreading. We repaired the substrate, reinforced critical zones, and applied a weatherproof paint system designed to reduce future cracking.</p>
+          <div class="meta">
+            <div class="mini" data-i18n="pr5m1">Scope: patching, reinforcement, coating</div>
+            <div class="mini" data-i18n="pr5m2">Challenge: match existing texture and color</div>
+            <div class="mini" data-i18n="pr5m3">Result: uniform finish and improved protection</div>
+          </div>
+        </article>
+
+        <article class="card fade">
+          <div class="tags">
+            <span class="tag" data-i18n="tagCommercial">Commercial</span>
+            <span class="tag" data-i18n="tagOffice">Office</span>
+            <span class="tag" data-i18n="tagWeekend">Weekend</span>
+          </div>
+          <h3 data-i18n="pr6t">Office refresh with minimal downtime</h3>
+          <p data-i18n="pr6p">We updated partitions, repaired walls, and repainted while keeping the business running. Work was scheduled around office hours with daily clean-ups.</p>
+          <div class="meta">
+            <div class="mini" data-i18n="pr6m1">Scope: repairs, paint, minor carpentry</div>
+            <div class="mini" data-i18n="pr6m2">Challenge: noise limits and fast dry times</div>
+            <div class="mini" data-i18n="pr6m3">Result: fresh look, no productivity loss</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="aboutTitle">About Stonebridge</h2>
+          <p class="sub" data-i18n="aboutSub">We’re a local crew focused on practical, high-quality construction—where details matter and clients feel informed throughout.</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="panel fade" style="padding:16px">
+          <h3 style="margin:0 0 10px;font-size:18px" data-i18n="aboutT1">What we believe in</h3>
+          <ul class="list">
+            <li class="li"><b data-i18n="ab1t">Craftsmanship you can see</b><span class="muted" data-i18n="ab1p">Straight lines, clean transitions, durable assemblies—finishes that hold up for years.</span></li>
+            <li class="li"><b data-i18n="ab2t">Communication you can rely on</b><span class="muted" data-i18n="ab2p">Regular updates, quick answers, and clear decisions—no guessing, no chasing.</span></li>
+            <li class="li"><b data-i18n="ab3t">Respect for your space</b><span class="muted" data-i18n="ab3p">Protection, dust control, and tidy work zones—especially important when you live or work on-site.</span></li>
+          </ul>
+        </div>
+
+        <aside class="panel fade" style="padding:16px">
+          <h3 style="margin:0 0 10px;font-size:18px" data-i18n="aboutT2">At a glance</h3>
+          <div class="heroStats" role="list" style="margin-top:0">
+            <div class="stat" role="listitem"><b data-i18n="ag1v">Local & responsive</b><span class="muted" data-i18n="ag1l">short travel time</span></div>
+            <div class="stat" role="listitem"><b data-i18n="ag2v">Skilled trades</b><span class="muted" data-i18n="ag2l">trusted partners</span></div>
+            <div class="stat" role="listitem"><b data-i18n="ag3v">Safety first</b><span class="muted" data-i18n="ag3l">clean site routines</span></div>
+            <div class="stat" role="listitem"><b data-i18n="ag4v">Documentation</b><span class="muted" data-i18n="ag4l">photos & checklists</span></div>
+          </div>
+          <div class="li" style="margin-top:10px">
+            <b data-i18n="aboutProofT">Proof over promises</b>
+            <span class="muted" data-i18n="aboutProofP">We’re happy to share examples similar to your project, explain options, and outline the trade-offs in plain language.</span>
+          </div>
+          <div class="ctaRow" style="margin-top:12px">
+            <a class="btn primary" href="#contact" data-i18n="aboutCta1">Talk to a project lead</a>
+            <a class="btn" href="#services" data-i18n="aboutCta2">What we can do</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="testTitle">What clients say</h2>
+          <p class="sub" data-i18n="testSub">Short, honest feedback from projects with different constraints—tight timelines, occupied homes, and detailed finishes.</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <figure class="quote fade">
+          <blockquote class="q" data-i18n="t1q">They were the first contractor who gave us a quote we actually understood. The bathroom looks premium and the site was clean every day.</blockquote>
+          <figcaption class="who" data-i18n="t1w">— Lena K., apartment renovation</figcaption>
+        </figure>
+        <figure class="quote fade">
+          <blockquote class="q" data-i18n="t2q">The team flagged an issue with the wall early and offered two solutions with clear cost differences. No drama—just practical decisions.</blockquote>
+          <figcaption class="who" data-i18n="t2w">— Marco S., structural opening</figcaption>
+        </figure>
+        <figure class="quote fade">
+          <blockquote class="q" data-i18n="t3q">We run a small office and needed the work done fast. They scheduled around us and the handover was spotless.</blockquote>
+          <figcaption class="who" data-i18n="t3w">— Aylin D., commercial refresh</figcaption>
+        </figure>
+      </div>
+
+      <div class="panel fade" style="margin-top:14px;padding:16px">
+        <div class="split">
+          <div class="li">
+            <b data-i18n="trustT">Trust elements that matter</b>
+            <span class="muted" data-i18n="trustP">Written scope, insured work, safety routines, and a documented handover—so quality doesn’t rely on “hope”.</span>
+          </div>
+          <div class="li">
+            <b data-i18n="trustCtaT">Want references for a similar project?</b>
+            <span class="muted" data-i18n="trustCtaP">Tell us your scope and timeline. We’ll share comparable examples and explain what to expect.</span>
+          </div>
+        </div>
+        <div class="ctaRow" style="margin-top:12px">
+          <a class="btn primary" href="#contact" data-i18n="trustBtn">Request references</a>
+          <a class="btn" href="#faq" data-i18n="trustBtn2">Read FAQ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="faqTitle">FAQ</h2>
+          <p class="sub" data-i18n="faqSub">Quick answers to common questions—timelines, pricing, guarantees, and what happens if surprises appear.</p>
+        </div>
+      </div>
+
+      <div class="panel fade" style="padding:16px">
+        <details open>
+          <summary data-i18n="f1q">How do you price projects?</summary>
+          <p data-i18n="f1a">We price based on scope, materials, site conditions, and timeline. Your quote includes a written description, assumptions, and optional upgrades as separate line items.</p>
+        </details>
+        <details>
+          <summary data-i18n="f2q">Can you work while we live in the home?</summary>
+          <p data-i18n="f2a">Yes. We plan noisy tasks, protect floors, isolate dusty zones, and keep essential areas usable where possible. Daily clean-up is part of our routine.</p>
+        </details>
+        <details>
+          <summary data-i18n="f3q">What if you discover hidden damage?</summary>
+          <p data-i18n="f3a">We stop, document the issue, and present options with pricing before continuing. You decide—no unapproved work, no surprise invoices.</p>
+        </details>
+        <details>
+          <summary data-i18n="f4q">Do you help with permits or planning?</summary>
+          <p data-i18n="f4a">For relevant projects we can coordinate with architects/engineers and support documentation. Requirements vary, so we clarify early during the site visit.</p>
+        </details>
+        <details>
+          <summary data-i18n="f5q">Do you provide a warranty?</summary>
+          <p data-i18n="f5a">Yes—warranty for agreed workmanship. At handover we run a punch list together and fix remaining items promptly.</p>
+        </details>
+        <details>
+          <summary data-i18n="f6q">How soon can you start?</summary>
+          <p data-i18n="f6a">It depends on scope and material lead times. We’ll propose a realistic start window and confirm milestones once materials and access are secured.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2 data-i18n="contactTitle">Contact</h2>
+          <p class="sub" data-i18n="contactSub">Tell us what you want to build or improve. We’ll respond quickly, ask the right questions, and propose the next steps.</p>
+        </div>
+        <a class="btn" href="tel:+4915770000000">☎ <span data-i18n="contactCall">Call +49 1577 0000000</span></a>
+      </div>
+
+      <div class="grid contactGrid">
+        <div class="panel fade" style="padding:16px">
+          <div class="ok" id="okMsg" data-i18n="okMsg">Thanks—your message is ready to send. (Demo form: no network request.)</div>
+          <form id="contactForm" novalidate>
+            <div class="split" style="gap:10px">
+              <div class="field">
+                <label for="name" data-i18n="cName">Name</label>
+                <input id="name" name="name" autocomplete="name" required />
+                <div class="err" data-err="name" data-i18n="eName">Please enter your name.</div>
+              </div>
+              <div class="field">
+                <label for="phone" data-i18n="cPhone">Phone</label>
+                <input id="phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+49 ..." required />
+                <div class="err" data-err="phone" data-i18n="ePhone">Please enter a valid phone number.</div>
+              </div>
+            </div>
+
+            <div class="split" style="gap:10px">
+              <div class="field">
+                <label for="email" data-i18n="cEmail">Email</label>
+                <input id="email" name="email" inputmode="email" autocomplete="email" required />
+                <div class="err" data-err="email" data-i18n="eEmail">Please enter a valid email address.</div>
+              </div>
+              <div class="field">
+                <label for="service" data-i18n="cService">Service</label>
+                <select id="service" name="service" required>
+                  <option value="" data-i18n="cSel">Select…</option>
+                  <option value="reno" data-i18n="optReno">Renovation / Remodeling</option>
+                  <option value="struct" data-i18n="optStruct">Masonry / Structural</option>
+                  <option value="ext" data-i18n="optExt">Extension / Conversion</option>
+                  <option value="roof" data-i18n="optRoof">Roof / Facade</option>
+                  <option value="energy" data-i18n="optEnergy">Energy Upgrade</option>
+                  <option value="comm" data-i18n="optComm">Commercial Fit-Out</option>
+                </select>
+                <div class="err" data-err="service" data-i18n="eService">Please choose a service.</div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="details" data-i18n="cDetails">Project details</label>
+              <textarea id="details" name="details" required placeholder=""></textarea>
+              <div class="help" data-i18n="cHelp">Include location, timeframe, and any constraints (parking, access, occupied home).</div>
+              <div class="err" data-err="details" data-i18n="eDetails">Please add a short description (at least 20 characters).</div>
+            </div>
+
+            <div class="field">
+              <label for="budget" data-i18n="cBudget">Approx. budget</label>
+              <select id="budget" name="budget" required>
+                <option value="" data-i18n="cSel2">Select…</option>
+                <option value="under5" data-i18n="b1">Under €5,000</option>
+                <option value="5to15" data-i18n="b2">€5,000–€15,000</option>
+                <option value="15to40" data-i18n="b3">€15,000–€40,000</option>
+                <option value="40plus" data-i18n="b4">€40,000+</option>
+                <option value="unsure" data-i18n="b5">Not sure yet</option>
+              </select>
+              <div class="err" data-err="budget" data-i18n="eBudget">Please select a budget range.</div>
+            </div>
+
+            <button class="btn primary" type="submit" data-i18n="cSend">Send request</button>
+            <div class="help" data-i18n="cPrivacy">We use your details only to respond to your inquiry. No spam, no sharing.</div>
+          </form>
+        </div>
+
+        <aside class="panel fade" style="padding:16px">
+          <h3 style="margin:0 0 8px;font-size:18px" data-i18n="infoTitle">Company info</h3>
+          <div class="li">
+            <b>Stonebridge Construction</b>
+            <span class="muted" data-i18n="infoAddr">Serving: Munich area & surrounding towns</span>
+          </div>
+          <div class="split" style="margin-top:10px">
+            <div class="li">
+              <b data-i18n="infoHoursT">Hours</b>
+              <span class="muted" data-i18n="infoHoursP">Mon–Fri 08:00–18:00 • Sat by appointment</span>
+            </div>
+            <div class="li">
+              <b data-i18n="infoRespT">Response</b>
+              <span class="muted" data-i18n="infoRespP">We aim to reply within 48 hours</span>
+            </div>
+          </div>
+          <div class="li" style="margin-top:10px">
+            <b data-i18n="infoNextT">Next step</b>
+            <span class="muted" data-i18n="infoNextP">After your message we’ll ask 2–3 quick questions and, if needed, book a site visit for measurements.</span>
+          </div>
+          <div class="ctaRow" style="margin-top:12px">
+            <a class="btn" href="mailto:hello@stonebridge.example" aria-label="Email Stonebridge Construction">✉ <span data-i18n="infoMail">Email us</span></a>
+            <a class="btn" href="#services" data-i18n="infoBack">Back to services</a>
+          </div>
+          <div class="li" style="margin-top:10px">
+            <b data-i18n="infoNoteT">Working safely</b>
+            <span class="muted" data-i18n="infoNoteP">Site protection, tidy walkways, and clear signage—especially important in shared buildings.</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+      <div>© <span id="y"></span> <b>Stonebridge</b> <span class="muted" data-i18n="foot1">Construction.</span> <span class="muted" data-i18n="foot2">All rights reserved.</span></div>
+      <div class="muted" data-i18n="foot3">Built for speed, accessibility, and clarity.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const T={
+en:{
+brandTag:"Construction & Renovation",
+navHome:"Home",navServices:"Services",navProjects:"Projects",navAbout:"About Us",navProcess:"Process",navTestimonials:"Testimonials",navFaq:"FAQ",navContact:"Contact",
+heroKicker:"Local team. Precise work. Clear timelines.",
+heroTitle:"Build, renovate, and upgrade—without the stress.",
+heroLead:"From room-by-room renovations to full extensions, we manage your project end-to-end: planning support, skilled trades, clean sites, and consistent communication.",
+heroCta1:"Request a free site visit",heroCta2:"See recent work",heroCta3:"Call now",heroCta4:"Explore services",heroCta5:"Common questions",
+badge1:"Transparent quotes",badge2:"Fixed milestones",badge3:"Clean & safe sites",badge4:"Insured workmanship",
+cardTop:"What you can expect",
+stat1v:"12+ years",stat1l:"hands-on experience",
+stat2v:"48h",stat2l:"reply time goal",
+stat3v:"Warranty",stat3l:"on agreed work",
+stat4v:"One lead",stat4l:"single point of contact",
+heroNoteT:"Straight answers, no surprises",
+heroNoteP:"We flag risks early (hidden damage, permits, deliveries) and propose options before they become delays.",
+servicesTitle:"Services built around real projects",
+servicesSub:"Clear scope, quality materials, and a crew that shows up. Choose a single service or bundle a full renovation package.",
+servicesCta:"Get an estimate",
+srv1t:"Renovations & Remodeling",
+srv1p:"Kitchen and bathroom refits, new layouts, flooring, plastering, painting, doors, and built-ins—planned to reduce downtime and keep your home usable.",
+srv2t:"Masonry & Structural Work",
+srv2p:"Load-bearing walls, openings, lintels, foundations, brick/block repairs, and moisture protection—done with proper calculations and safe site setup.",
+srv3t:"Extensions & Conversions",
+srv3p:"Room additions, garage conversions, attic upgrades, and small builds. We coordinate trades so the timeline stays predictable and the finish is consistent.",
+srv4t:"Roofing, Gutters & Facade",
+srv4p:"Leak fixes, insulation upgrades, guttering, flashing, facade repairs, and paint systems that handle weather and reduce maintenance over time.",
+srv5t:"Energy-Efficient Upgrades",
+srv5p:"Thermal insulation, airtightness improvements, window/door replacement coordination, and moisture-safe detailing—comfort up, bills down.",
+srv6t:"Commercial Fit-Out & Maintenance",
+srv6p:"Retail and office updates, partition walls, finishes, repairs, and scheduled maintenance with minimal disruption—clean handovers, documented progress.",
+svcPackT:"Need a full package?",
+svcPackP:"We can combine design support, demolition, structure, finishes, and coordination into a single managed plan—one contract, one schedule.",
+svcScopeT:"Scope you can trust",
+svcScopeP:"Each quote includes scope, materials, assumptions, and milestones. Optional upgrades are separated so you stay in control.",
+whyTitle:"Why homeowners and businesses choose us",
+whySub:"Construction is stressful when communication is vague. We make it simple: define the work, protect the site, and keep you updated.",
+why1t:"Transparent planning",
+why1p:"We confirm measurements, constraints, and access before we start. You get a timeline, milestone checks, and a clear payment structure.",
+why2t:"Quality control",
+why2p:"Daily site checks, neat finishes, and documented progress photos. If something isn’t right, we fix it—no arguments.",
+why3t:"Reliable crew",
+why3p:"Skilled trades, insured work, and a lead who answers the phone. We respect your home: covers, dust control, and clean handover.",
+why4t:"On-time mindset",
+why4p:"We order early, coordinate deliveries, and avoid “gaps” between trades. When delays happen, you hear it first—with options.",
+why5t:"Clear guarantees",
+why5p:"Warranty for agreed workmanship. We provide a punch list at the end and resolve it quickly, so you can move on with confidence.",
+why6t:"Responsible materials",
+why6p:"We recommend durable, proven materials—moisture-safe assemblies and efficient detailing that reduces long-term costs.",
+procTitle:"Our process: predictable from day one",
+procSub:"A clear process keeps budgets and timelines stable. You’ll always know what happens next—and what we need from you.",
+procCta:"Book a consultation",
+p1t:"1) Site visit & goals",p1p:"We assess the space, listen to priorities, confirm constraints, and discuss finishes and performance targets.",
+p2t:"2) Scope & quote",p2p:"You receive a written scope with materials, assumptions, and timeline. Options are separated so you can choose.",
+p3t:"3) Prep & protection",p3p:"We protect floors, isolate dusty areas, plan access, and schedule deliveries so work starts clean and organized.",
+p4t:"4) Build & updates",p4p:"Daily progress, weekly check-ins, and quick decisions on any surprises. Quality checks at each milestone.",
+p5t:"5) Finish & handover",p5p:"Punch list, final cleaning, and walk-through. We explain maintenance and provide warranty details.",
+procSideT:"What makes projects go smoothly",
+ps1t:"Single point of contact",ps1p:"One lead coordinates trades, materials, and decisions—no “telephone game”.",
+ps2t:"Milestone checks",ps2p:"We verify structure, waterproofing, and alignment before finishes go on.",
+ps3t:"Dust & noise control",ps3p:"Protective covers, extraction, and sensible scheduling—especially in occupied homes.",
+ps4t:"Budget clarity",ps4p:"Changes are priced before execution. No “surprise invoice” at the end.",
+procSideCta1:"Start a project",procSideCta2:"View project notes",
+projTitle:"Recent projects",
+projSub:"Realistic work with real constraints—tight access, occupied homes, weather windows, and deadlines. Here’s how we handled it.",
+projCta:"Ask about your project",
+tagRenov:"Renovation",tagBath:"Bathroom",tag2w:"2 weeks",
+pr1t:"Compact bathroom rebuild with waterproofing upgrade",
+pr1p:"Old tiles had water intrusion behind the shower. We rebuilt the wet area, improved slopes, installed a sealed membrane system, and upgraded ventilation to prevent recurring moisture.",
+pr1m1:"Scope: demo, waterproofing, tiling, fixtures",
+pr1m2:"Challenge: occupied apartment, limited storage",
+pr1m3:"Result: dry walls, clean lines, easy maintenance",
+tagExt:"Extension",tagStruct:"Structural",tag6w:"6 weeks",
+pr2t:"Living room opening with steel support",
+pr2p:"The client wanted an open-plan layout. We created a larger opening, installed a steel beam, coordinated engineering, and rebuilt finishes so the change looks original—not “patched”.",
+pr2m1:"Scope: opening, steel, plaster, paint",
+pr2m2:"Challenge: clean dust control and safe access",
+pr2m3:"Result: brighter space and stronger flow",
+tagRoof:"Roofing",tagEnergy:"Efficiency",tag4d:"4 days",
+pr3t:"Roof leak repair + insulation detail fix",
+pr3p:"A recurring leak was caused by damaged flashing and a poorly sealed junction. We replaced the critical sections, corrected insulation continuity, and improved drainage points.",
+pr3m1:"Scope: flashing, membrane, gutter checks",
+pr3m2:"Challenge: weather window and safe scaffolding",
+pr3m3:"Result: dry attic + lower heat loss",
+tagKitchen:"Kitchen",tagFit:"Fit-out",tag10d:"10 days",
+pr4t:"Kitchen update with durable finishes",
+pr4p:"We refreshed the layout without moving major plumbing, replaced surfaces, improved lighting, and added moisture-resistant backing and edge protection for longevity.",
+pr4m1:"Scope: surfaces, backsplash, lighting coordination",
+pr4m2:"Challenge: keep cooking possible during works",
+pr4m3:"Result: brighter, easier-to-clean kitchen",
+tagFacade:"Facade",tagMasonry:"Masonry",tag3w:"3 weeks",
+pr5t:"Facade repair + repaint with crack prevention",
+pr5p:"Hairline cracks and hollow areas were spreading. We repaired the substrate, reinforced critical zones, and applied a weatherproof paint system designed to reduce future cracking.",
+pr5m1:"Scope: patching, reinforcement, coating",
+pr5m2:"Challenge: match existing texture and color",
+pr5m3:"Result: uniform finish and improved protection",
+tagCommercial:"Commercial",tagOffice:"Office",tagWeekend:"Weekend",
+pr6t:"Office refresh with minimal downtime",
+pr6p:"We updated partitions, repaired walls, and repainted while keeping the business running. Work was scheduled around office hours with daily clean-ups.",
+pr6m1:"Scope: repairs, paint, minor carpentry",
+pr6m2:"Challenge: noise limits and fast dry times",
+pr6m3:"Result: fresh look, no productivity loss",
+aboutTitle:"About Stonebridge",
+aboutSub:"We’re a local crew focused on practical, high-quality construction—where details matter and clients feel informed throughout.",
+aboutT1:"What we believe in",
+ab1t:"Craftsmanship you can see",ab1p:"Straight lines, clean transitions, durable assemblies—finishes that hold up for years.",
+ab2t:"Communication you can rely on",ab2p:"Regular updates, quick answers, and clear decisions—no guessing, no chasing.",
+ab3t:"Respect for your space",ab3p:"Protection, dust control, and tidy work zones—especially important when you live or work on-site.",
+aboutT2:"At a glance",
+ag1v:"Local & responsive",ag1l:"short travel time",
+ag2v:"Skilled trades",ag2l:"trusted partners",
+ag3v:"Safety first",ag3l:"clean site routines",
+ag4v:"Documentation",ag4l:"photos & checklists",
+aboutProofT:"Proof over promises",
+aboutProofP:"We’re happy to share examples similar to your project, explain options, and outline the trade-offs in plain language.",
+aboutCta1:"Talk to a project lead",aboutCta2:"What we can do",
+testTitle:"What clients say",
+testSub:"Short, honest feedback from projects with different constraints—tight timelines, occupied homes, and detailed finishes.",
+t1q:"They were the first contractor who gave us a quote we actually understood. The bathroom looks premium and the site was clean every day.",
+t1w:"— Lena K., apartment renovation",
+t2q:"The team flagged an issue with the wall early and offered two solutions with clear cost differences. No drama—just practical decisions.",
+t2w:"— Marco S., structural opening",
+t3q:"We run a small office and needed the work done fast. They scheduled around us and the handover was spotless.",
+t3w:"— Aylin D., commercial refresh",
+trustT:"Trust elements that matter",
+trustP:"Written scope, insured work, safety routines, and a documented handover—so quality doesn’t rely on “hope”.",
+trustCtaT:"Want references for a similar project?",
+trustCtaP:"Tell us your scope and timeline. We’ll share comparable examples and explain what to expect.",
+trustBtn:"Request references",trustBtn2:"Read FAQ",
+faqTitle:"FAQ",
+faqSub:"Quick answers to common questions—timelines, pricing, guarantees, and what happens if surprises appear.",
+f1q:"How do you price projects?",
+f1a:"We price based on scope, materials, site conditions, and timeline. Your quote includes a written description, assumptions, and optional upgrades as separate line items.",
+f2q:"Can you work while we live in the home?",
+f2a:"Yes. We plan noisy tasks, protect floors, isolate dusty zones, and keep essential areas usable where possible. Daily clean-up is part of our routine.",
+f3q:"What if you discover hidden damage?",
+f3a:"We stop, document the issue, and present options with pricing before continuing. You decide—no unapproved work, no surprise invoices.",
+f4q:"Do you help with permits or planning?",
+f4a:"For relevant projects we can coordinate with architects/engineers and support documentation. Requirements vary, so we clarify early during the site visit.",
+f5q:"Do you provide a warranty?",
+f5a:"Yes—warranty for agreed workmanship. At handover we run a punch list together and fix remaining items promptly.",
+f6q:"How soon can you start?",
+f6a:"It depends on scope and material lead times. We’ll propose a realistic start window and confirm milestones once materials and access are secured.",
+contactTitle:"Contact",
+contactSub:"Tell us what you want to build or improve. We’ll respond quickly, ask the right questions, and propose the next steps.",
+contactCall:"Call +49 1577 0000000",
+okMsg:"Thanks—your message is ready to send. (Demo form: no network request.)",
+cName:"Name",cPhone:"Phone",cEmail:"Email",cService:"Service",cDetails:"Project details",cBudget:"Approx. budget",cSend:"Send request",
+cHelp:"Include location, timeframe, and any constraints (parking, access, occupied home).",
+cPrivacy:"We use your details only to respond to your inquiry. No spam, no sharing.",
+cSel:"Select…",cSel2:"Select…",
+optReno:"Renovation / Remodeling",optStruct:"Masonry / Structural",optExt:"Extension / Conversion",optRoof:"Roof / Facade ",optEnergy:"Energy Upgrade",optComm:"Commercial Fit-Out",
+optRoof:"Roof / Facade",optEnergy:"Energy Upgrade",optComm:"Commercial Fit-Out",
+b1:"Under €5,000",b2:"€5,000–€15,000",b3:"€15,000–€40,000",b4:"€40,000+",b5:"Not sure yet",
+eName:"Please enter your name.",ePhone:"Please enter a valid phone number.",eEmail:"Please enter a valid email address.",eService:"Please choose a service.",eDetails:"Please add a short description (at least 20 characters).",eBudget:"Please select a budget range.",
+infoTitle:"Company info",infoAddr:"Serving: Munich area & surrounding towns",
+infoHoursT:"Hours",infoHoursP:"Mon–Fri 08:00–18:00 • Sat by appointment",
+infoRespT:"Response",infoRespP:"We aim to reply within 48 hours",
+infoNextT:"Next step",infoNextP:"After your message we’ll ask 2–3 quick questions and, if needed, book a site visit for measurements.",
+infoMail:"Email us",infoBack:"Back to services",
+infoNoteT:"Working safely",infoNoteP:"Site protection, tidy walkways, and clear signage—especially important in shared buildings.",
+foot1:"Construction.",foot2:"All rights reserved.",foot3:"Built for speed, accessibility, and clarity."
+},
+de:{
+brandTag:"Bau & Sanierung",
+navHome:"Start",navServices:"Leistungen",navProjects:"Projekte",navAbout:"Über uns",navProcess:"Ablauf",navTestimonials:"Referenzen",navFaq:"FAQ",navContact:"Kontakt",
+heroKicker:"Lokales Team. Präzise Arbeit. Klare Termine.",
+heroTitle:"Bauen, sanieren und modernisieren – ohne Stress.",
+heroLead:"Von einzelnen Renovierungen bis zu Anbauten begleiten wir Ihr Projekt vollständig: Planung, erfahrene Handwerker, saubere Baustellen und klare Kommunikation.",
+heroCta1:"Kostenlosen Vor-Ort-Termin anfragen",heroCta2:"Projekte ansehen",heroCta3:"Jetzt anrufen",heroCta4:"Leistungen entdecken",heroCta5:"Häufige Fragen",
+badge1:"Transparente Angebote",badge2:"Feste Meilensteine",badge3:"Saubere Baustellen",badge4:"Versicherte Arbeiten",
+cardTop:"Was Sie erwarten können",
+stat1v:"12+ Jahre",stat1l:"Praxiserfahrung",
+stat2v:"48 Std.",stat2l:"Antwortzeit-Ziel",
+stat3v:"Gewährleistung",stat3l:"auf vereinbarte Arbeiten",
+stat4v:"Ein Ansprechpartner",stat4l:"für Ihr Projekt",
+heroNoteT:"Klare Aussagen, keine Überraschungen",
+heroNoteP:"Wir weisen frühzeitig auf Risiken hin und zeigen Lösungen, bevor es zu Verzögerungen kommt.",
+servicesTitle:"Leistungen für echte Bauprojekte",
+servicesSub:"Klare Leistungen, hochwertige Materialien und ein verlässliches Team. Einzelarbeiten oder komplette Sanierungspakete.",
+servicesCta:"Angebot anfragen",
+srv1t:"Renovierung & Umbau",
+srv1p:"Bad- und Küchensanierungen, neue Grundrisse, Böden, Putz, Malerarbeiten, Türen und Einbauten – mit minimaler Beeinträchtigung.",
+srv2t:"Mauerwerk & Statik",
+srv2p:"Tragende Wände, Durchbrüche, Stürze, Fundamente und Feuchtigkeitsschutz – fachgerecht und sicher ausgeführt.",
+srv3t:"Anbauten & Umnutzungen",
+srv3p:"Raumerweiterungen, Garagen- und Dachausbauten. Gewerke sauber koordiniert für planbare Abläufe.",
+srv4t:"Dach, Rinnen & Fassade",
+srv4p:"Leckagebeseitigung, Dämmung, Dachrinnen, Anschlüsse, Fassadenreparaturen und langlebige Beschichtungen.",
+srv5t:"Energieeffiziente Maßnahmen",
+srv5p:"Wärmedämmung, Luftdichtheit, Fenster- und Türentausch sowie feuchtesichere Details – für mehr Komfort und geringere Kosten.",
+srv6t:"Gewerblicher Innenausbau & Wartung",
+srv6p:"Büros und Läden: Umbauten, Reparaturen und Wartung mit minimaler Betriebsunterbrechung.",
+svcPackT:"Komplettlösung gewünscht?",
+svcPackP:"Wir bündeln Planung, Rückbau, Rohbau und Ausbau in einem abgestimmten Gesamtpaket.",
+svcScopeT:"Verlässlicher Leistungsumfang",
+svcScopeP:"Unsere Angebote enthalten klare Beschreibungen, Materialien und Meilensteine – Zusatzoptionen transparent getrennt.",
+whyTitle:"Warum Kunden uns wählen",
+whySub:"Bauprojekte funktionieren nur mit klarer Kommunikation. Genau darauf legen wir Wert.",
+why1t:"Transparente Planung",
+why1p:"Maße, Zugänge und Randbedingungen werden vor Start geklärt. Sie erhalten Zeitplan und feste Schritte.",
+why2t:"Qualitätskontrolle",
+why2p:"Regelmäßige Kontrollen, saubere Ausführung und Fotodokumentation.",
+why3t:"Zuverlässiges Team",
+why3p:"Erfahrene Handwerker, versicherte Arbeiten und respektvoller Umgang mit Ihrem Eigentum.",
+why4t:"Termintreue",
+why4p:"Materialien werden frühzeitig bestellt, Abläufe sauber koordiniert.",
+why5t:"Klare Gewährleistung",
+why5p:"Abnahme mit Mängelliste und zügige Nachbesserung.",
+why6t:"Nachhaltige Materialien",
+why6p:"Bewährte, langlebige Lösungen mit Fokus auf Werterhalt.",
+procTitle:"Unser Ablauf – von Anfang an planbar",
+procSub:"Ein klarer Prozess sorgt für stabile Kosten und Termine.",
+procCta:"Beratung buchen",
+p1t:"1) Vor-Ort-Termin",p1p:"Bestandsaufnahme, Ziele, Materialien und Rahmenbedingungen.",
+p2t:"2) Angebot & Planung",p2p:"Schriftlicher Leistungsumfang mit Optionen.",
+p3t:"3) Vorbereitung",p3p:"Baustellenschutz, Logistik und Terminplanung.",
+p4t:"4) Ausführung",p4p:"Regelmäßige Updates und Qualitätsprüfungen.",
+p5t:"5) Abnahme",p5p:"Reinigung, Übergabe und Gewährleistung.",
+procSideT:"Was Projekte reibungslos macht",
+ps1t:"Ein Ansprechpartner",ps1p:"Zentrale Koordination ohne Informationsverlust.",
+ps2t:"Zwischenabnahmen",ps2p:"Kontrolle kritischer Schritte vor dem Ausbau.",
+ps3t:"Staub- & Lärmschutz",ps3p:"Besonders wichtig in bewohnten Objekten.",
+ps4t:"Kostenklarheit",ps4p:"Änderungen nur nach Freigabe.",
+procSideCta1:"Projekt starten",procSideCta2:"Projekte ansehen",
+projTitle:"Aktuelle Projekte",
+projSub:"Praxisnahe Lösungen unter realen Bedingungen.",
+projCta:"Projekt besprechen",
+tagRenov:"Sanierung",tagBath:"Bad",tag2w:"2 Wochen",
+pr1t:"Kompakte Badsanierung mit neuer Abdichtung",
+pr1p:"Feuchtigkeitsschäden wurden behoben und der Nassbereich vollständig neu aufgebaut.",
+pr1m1:"Leistung: Rückbau, Abdichtung, Fliesen",
+pr1m2:"Herausforderung: bewohnte Wohnung",
+pr1m3:"Ergebnis: dauerhaft trockene Konstruktion",
+tagExt:"Anbau",tagStruct:"Statik",tag6w:"6 Wochen",
+pr2t:"Wohnraumerweiterung mit Stahlträger",
+pr2p:"Durchbruch für offene Raumgestaltung inklusive statischer Absicherung.",
+pr2m1:"Leistung: Durchbruch, Stahl, Ausbau",
+pr2m2:"Herausforderung: Staubschutz",
+pr2m3:"Ergebnis: heller, offener Raum",
+tagRoof:"Dach",tagEnergy:"Effizienz",tag4d:"4 Tage",
+pr3t:"Dachlecksanierung und Dämmdetail",
+pr3p:"Schadhafte Anschlüsse wurden erneuert und Wärmeverluste reduziert.",
+pr3m1:"Leistung: Anschlüsse, Abdichtung",
+pr3m2:"Herausforderung: Wetterfenster",
+pr3m3:"Ergebnis: trockenes Dach",
+aboutTitle:"Über Stonebridge",
+aboutSub:"Ein lokales Bauunternehmen mit Fokus auf Qualität und klare Abläufe.",
+aboutT1:"Unsere Werte",
+ab1t:"Saubere Handwerksarbeit",ab1p:"Details, die langfristig halten.",
+ab2t:"Verlässliche Kommunikation",ab2p:"Klar, ehrlich und erreichbar.",
+ab3t:"Respekt vor Ihrem Zuhause",ab3p:"Schutz und Ordnung auf der Baustelle.",
+aboutT2:"Kurzprofil",
+ag1v:"Regional",ag1l:"kurze Wege",
+ag2v:"Erfahren",ag2l:"bewährte Partner",
+ag3v:"Sicher",ag3l:"saubere Abläufe",
+ag4v:"Dokumentiert",ag4l:"Fotos & Checklisten",
+aboutProofT:"Nachvollziehbar statt Versprechen",
+aboutProofP:"Wir erklären Optionen verständlich und zeigen reale Beispiele.",
+aboutCta1:"Beratung anfragen",aboutCta2:"Leistungen ansehen",
+testTitle:"Kundenstimmen",
+testSub:"Ehrliches Feedback aus verschiedenen Projekten.",
+t1q:"Endlich ein Angebot, das verständlich war. Das Bad ist hochwertig und alles blieb sauber.",
+t1w:"— Lena K., Wohnung",
+t2q:"Probleme wurden früh erkannt und klar erklärt.",
+t2w:"— Marco S., Umbau",
+t3q:"Umbau im laufenden Betrieb – perfekt organisiert.",
+t3w:"— Aylin D., Büro",
+trustT:"Vertrauen durch Struktur",
+trustP:"Klare Abläufe, Versicherungsschutz und saubere Übergabe.",
+trustCtaT:"Referenzen zu ähnlichen Projekten?",
+trustCtaP:"Gerne zeigen wir vergleichbare Arbeiten.",
+trustBtn:"Referenzen anfragen",trustBtn2:"FAQ lesen",
+faqTitle:"FAQ",
+faqSub:"Die wichtigsten Antworten auf einen Blick.",
+f1q:"Wie kalkulieren Sie Preise?",
+f1a:"Nach Leistungsumfang, Materialien und Rahmenbedingungen.",
+f2q:"Arbeiten Sie in bewohnten Häusern?",
+f2a:"Ja, mit Schutzmaßnahmen und täglicher Reinigung.",
+f3q:"Was bei versteckten Schäden?",
+f3a:"Wir informieren sofort und klären Optionen vorab.",
+f4q:"Unterstützen Sie bei Genehmigungen?",
+f4a:"Ja, in Abstimmung mit Planern.",
+f5q:"Gibt es Gewährleistung?",
+f5a:"Ja, auf vereinbarte Leistungen.",
+f6q:"Wann können Sie starten?",
+f6a:"Je nach Umfang und Materialverfügbarkeit.",
+contactTitle:"Kontakt",
+contactSub:"Beschreiben Sie Ihr Projekt – wir melden uns zeitnah.",
+contactCall:"Anrufen +49 1577 0000000",
+okMsg:"Vielen Dank! Ihre Anfrage ist vorbereitet (Demo-Formular).",
+cName:"Name",cPhone:"Telefon",cEmail:"E-Mail",cService:"Leistung",cDetails:"Projektbeschreibung",cBudget:"Budget",
+cSend:"Anfrage senden",
+cHelp:"Ort, Zeitraum und Besonderheiten angeben.",
+cPrivacy:"Ihre Daten werden nur zur Bearbeitung Ihrer Anfrage genutzt.",
+cSel:"Auswählen…",cSel2:"Auswählen…",
+optReno:"Renovierung",optStruct:"Statik",optExt:"Anbau",optRoof:"Dach/Fassade",optEnergy:"Energie",optComm:"Gewerbe",
+b1:"Unter 5.000 €",b2:"5.000–15.000 €",b3:"15.000–40.000 €",b4:"Über 40.000 €",b5:"Noch offen",
+eName:"Name eingeben.",ePhone:"Telefonnummer prüfen.",eEmail:"E-Mail prüfen.",eService:"Leistung wählen.",eDetails:"Mindestens 20 Zeichen.",eBudget:"Budget wählen.",
+infoTitle:"Unternehmensdaten",infoAddr:"Einsatzgebiet: Raum München",
+infoHoursT:"Zeiten",infoHoursP:"Mo–Fr 08–18 Uhr • Sa nach Absprache",
+infoRespT:"Antwortzeit",infoRespP:"Rückmeldung innerhalb 48 Std.",
+infoNextT:"Nächster Schritt",infoNextP:"Kurze Rückfragen und ggf. Vor-Ort-Termin.",
+infoMail:"E-Mail senden",infoBack:"Zurück zu Leistungen",
+infoNoteT:"Sicher arbeiten",infoNoteP:"Saubere Wege und klare Absicherung.",
+foot1:"Bau.",foot2:"Alle Rechte vorbehalten.",foot3:"Optimiert für Geschwindigkeit & Zugänglichkeit."
+}
+};
+
+const $=s=>document.querySelectorAll(s);
+let lang="en";
+function setLang(l){
+lang=l;
+$("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+$("[data-i18n]").forEach(el=>el.textContent=T[l][el.dataset.i18n]||el.textContent);
+}
+$("[data-lang]").forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+setLang("en");
+
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.15});
+$(".fade").forEach(el=>io.observe(el));
+
+const mBtn=document.getElementById("menuBtn"),nav=document.getElementById("siteNav");
+mBtn.onclick=()=>{nav.classList.toggle("open");mBtn.setAttribute("aria-expanded",nav.classList.contains("open"))};
+$("[data-nav]").forEach(a=>a.onclick=()=>nav.classList.remove("open"));
+
+const f=document.getElementById("contactForm"),ok=document.getElementById("okMsg");
+f.onsubmit=e=>{
+e.preventDefault();let v=true;
+["name","phone","email","service","details","budget"].forEach(id=>{
+const i=f[id],err=document.querySelector(`[data-err="${id}"]`);
+let bad=!i.value||(id==="details"&&i.value.length<20)||(id==="email"&&!/^[^@]+@[^@]+\.[^@]+$/.test(i.value));
+err.style.display=bad?"block":"none";v&=!bad;
+});
+if(v){ok.style.display="block";f.reset()}
+};
+
+document.getElementById("y").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
